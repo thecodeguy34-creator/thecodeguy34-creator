@@ -1,7 +1,8 @@
 <div align="center">
 
-# Hey, I'm The Code Guy 👋
-### Computer Vision & Deep Learning Engineer | Building Trustworthy, Edge-Ready AI Systems
+<img src="./banner.svg" alt="The Code Guy Banner" width="100%" />
+
+<br/>
 
 **Focus:** `Computer Vision` • `Edge AI` • `OOD Detection & AI Safety` • `Multimodal AI`  
 **Contact:** [thecodeguy34@gmail.com](mailto:thecodeguy34@gmail.com)
