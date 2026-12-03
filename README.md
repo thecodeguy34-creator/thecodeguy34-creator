@@ -1,13 +1,10 @@
 <div align="center">
 
-<!-- Animated Typing Header Banner -->
-<img src="https://demolab.com" alt="Typing SVG" />
+# Hey, I'm The Code Guy 👋
+### Computer Vision & Deep Learning Engineer | Building Trustworthy, Edge-Ready AI Systems
 
-<p>
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <a href="mailto:thecodeguy34@gmail.com"><img src="https://shields.io" /></a>
-</p>
+**Focus:** `Computer Vision` • `Edge AI` • `OOD Detection & AI Safety` • `Multimodal AI`  
+**Contact:** [thecodeguy34@gmail.com](mailto:thecodeguy34@gmail.com)
 
 </div>
 
@@ -29,17 +26,10 @@ For my final year project, I built **AgriLens Pro**, a two-stage tomato leaf dis
 
 ### Tools & Stack
 
-<p>
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-</p>
+| Area | Technologies |
+| :--- | :--- |
+| **Deep Learning & Vision** | `Python` `TensorFlow` `Keras` `MobileNetV2` `OpenCV` `Scikit-learn` |
+| **Data & Workflow** | `NumPy` `Pandas` `Git` `GitHub` `Google Colab` `Roboflow` |
 
 ---
 
