@@ -1,11 +1,11 @@
 <div align="center">
 
-<img src="./banner.svg" alt="The Code Guy Banner" width="100%" />
+# 👋 Hey, I'm The Code Guy
+### Computer Vision & Deep Learning Engineer | Building Trustworthy, Edge-Ready AI Systems
 
-<br/>
+`Computer Vision` • `Edge AI` • `OOD Detection & AI Safety` • `Multimodal AI`
 
-**Focus:** `Computer Vision` • `Edge AI` • `OOD Detection & AI Safety` • `Multimodal AI`  
-**Contact:** [thecodeguy34@gmail.com](mailto:thecodeguy34@gmail.com)
+📫 **Email:** [thecodeguy34@gmail.com](mailto:thecodeguy34@gmail.com)
 
 </div>
 
